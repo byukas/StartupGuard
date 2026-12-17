@@ -1,8 +1,6 @@
 A lightweight, standalone Windows startup monitor written in a single C# file.  
 Built on native event-driven WinAPI watchers — zero background polling, zero idle disk I/O, and no external dependencies.
 
-<img width="649" height="458" alt="image" src="https://github.com/user-attachments/assets/37374de3-d291-49f4-b517-2f0415f48086" />
-
 # StartupGuard
 ## Features
 
@@ -12,6 +10,10 @@ Built on native event-driven WinAPI watchers — zero background polling, zero i
 - **Modern Windows 11 UI:** Automatically follows the system dark/light theme (`AppsUseLightTheme`), supports Per-Monitor V2 DPI scaling, dark title bars, rounded corners, and a custom dark/light tray menu.
 - **Adaptive Monochrome Tray Icon:** Matches the taskbar theme (`SystemUsesLightTheme`) and displays a red alert dot when a change is pending review.
 - **Zero Dependencies:** Compiles directly with the built-in Windows .NET Framework 4.x compiler (`csc.exe`) — no Visual Studio or NuGet packages required.
+
+
+<img width="649" height="458" alt="image" src="https://github.com/user-attachments/assets/37374de3-d291-49f4-b517-2f0415f48086" />
+
 
 ## Monitored Locations
 
